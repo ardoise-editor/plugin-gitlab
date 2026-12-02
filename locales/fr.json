@@ -86,5 +86,18 @@
   "gl.too_large": "trop gros pour être affiché",
   "gl.unapprove": "Retirer mon approbation",
   "gl.unapproved": "Approbation retirée.",
-  "gl.unresolve": "Rouvrir la discussion"
+  "gl.unresolve": "Rouvrir la discussion",
+  "gl.servers": "Serveurs",
+  "gl.to_forget": "à oublier",
+  "gl.to_add": "à ajouter",
+  "gl.undo": "Annuler",
+  "gl.forget_server": "Oublier",
+  "gl.add_server": "Ajouter un serveur",
+  "gl.add_server_help": "Un serveur autre que gitlab.com (un GitLab auto-hébergé) : son hôte, l’adresse de son interface web quand ce n’est pas https://<hôte>, et un jeton d’accès personnel. Le jeton n’est envoyé qu’à ce serveur.",
+  "gl.address_hint": "Adresse web (vide : https://<hôte>)",
+  "gl.add": "Ajouter",
+  "gl.network": "Certificat et proxy",
+  "gl.network_help": "Pour un serveur GitLab d’entreprise : l’autorité de certification qui a signé son certificat (un fichier PEM), et un proxy par lequel passent les requêtes (http://hôte:port). Vide : ceux du système.",
+  "gl.ca_hint": "Autorité de certification (chemin d’un fichier .pem)",
+  "gl.proxy_hint": "Proxy (http://hôte:port)"
 }

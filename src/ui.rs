@@ -594,30 +594,6 @@ fn tags(state: &State) -> Node {
     scroll(column(parts).spacing(4.0))
 }
 
-// ─── Settings ───────────────────────────────────────────────────────────────
-
-pub fn settings(state: &State, hosts: &[(String, String)]) -> Node {
-    let mut parts = vec![muted(t!("gl.settings_help").to_string())];
-    if hosts.is_empty() {
-        parts.push(muted(t!("gl.settings_none").to_string()));
-    }
-    for (host, address) in hosts {
-        parts.push(
-            row([
-                text(host.clone()).style(TextStyle::Bold),
-                muted(address.clone()),
-                armed(
-                    state,
-                    t!("gl.forget").to_string(),
-                    format!("confirm:forget:{host}"),
-                ),
-            ])
-            .spacing(8.0),
-        );
-    }
-    column(parts).spacing(8.0)
-}
-
 #[cfg(test)]
 mod tests {
     use super::*;
