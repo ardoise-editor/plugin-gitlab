@@ -95,5 +95,9 @@
   "gl.add_server": "Add a server",
   "gl.add_server_help": "A server other than gitlab.com (a self-managed GitLab): its host, the address of its web interface when it is not https://<host>, and a personal access token. The token is sent to that server only.",
   "gl.address_hint": "Web address (empty: https://<host>)",
-  "gl.add": "Add"
+  "gl.add": "Add",
+  "gl.network": "Certificate and proxy",
+  "gl.network_help": "For a GitLab server of a company: the certificate authority that signed its certificate (a PEM file), and a proxy the requests go through (http://host:port). Empty: the system's.",
+  "gl.ca_hint": "Certificate authority (path of a .pem file)",
+  "gl.proxy_hint": "Proxy (http://host:port)"
 }
