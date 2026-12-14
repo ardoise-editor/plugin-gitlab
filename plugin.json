@@ -4,7 +4,7 @@
     "en": "GitLab",
     "fr": "GitLab"
   },
-  "version": "1.2.0",
+  "version": "1.2.1",
   "api": 1,
   "description": {
     "en": "The merge requests of the project (list, make, read with files, diffs and comments, approve, merge, delete), its pipelines, its tags and its releases, in a tab of the Git panel",
